@@ -29,7 +29,7 @@ def test_each_ordinary_renders_valid_svg_in_its_tincture(ordinary):
     assert TINCTURE_COLORS["or"] in colours
     # the ordinary is drawn inside the shield clip
     group = root.find(f"{SVG_NS}g")
-    assert group.get("clip-path") == "url(#shield)"
+    assert group.get("clip-path") == "url(#heraldry-shield-clip)"
     assert len(list(group)) >= 2
 
 

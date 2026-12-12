@@ -55,8 +55,8 @@ def render_svg(arms: Arms, size: int = 300) -> str:
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 {W + 8} {H + 8}" '
         f'width="{size}" height="{size * (H + 8) / (W + 8):.0f}">',
-        f'<defs><clipPath id="shield"><path d="{SHIELD_PATH}"/></clipPath></defs>',
-        '<g clip-path="url(#shield)">',
+        f'<defs><clipPath id="heraldry-shield-clip"><path d="{SHIELD_PATH}"/></clipPath></defs>',
+        '<g clip-path="url(#heraldry-shield-clip)">',
         f'<rect x="0" y="0" width="{W}" height="{H}" fill="{TINCTURE_COLORS[arms.field]}"/>',
     ]
     if arms.ordinary is not None:
