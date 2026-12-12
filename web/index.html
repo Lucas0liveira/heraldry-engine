@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Heraldry Engine</title>
+<style>
+  body { font-family: sans-serif; margin: 20px; display: flex; gap: 32px; }
+  #left { width: 460px; flex: none; }
+  #blazon { width: 100%; font-size: 18px; padding: 6px; box-sizing: border-box; }
+  #error { color: #b00; white-space: pre-wrap; font-family: monospace; margin-top: 8px; min-height: 3em; }
+  #shield.stale { opacity: 0.25; }
+  .muted { color: #666; font-size: 13px; }
+</style>
+</head>
+<body>
+<div id="left">
+  <h3>Heraldry Engine</h3>
+  <label for="blazon">Blazon</label>
+  <input id="blazon" type="text" value="Gules, a chevron Argent" autocomplete="off" spellcheck="false">
+  <div id="error"></div>
+  <p class="muted">Supported: a field tincture, optionally followed by one ordinary in a tincture.<br>
+    Tinctures: Or, Argent, Azure, Gules, Vert, Sable, Purpure.<br>
+    Ordinaries: bend, fess, pale, chevron, cross, saltire, chief.<br>
+    Examples: <i>Azure</i> · <i>Azure, a bend Or</i> · <i>Argent, a cross Gules</i></p>
+</div>
+<div id="shield"></div>
+<script src="heraldry.js"></script>
+</body>
+</html>
